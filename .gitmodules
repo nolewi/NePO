@@ -1,0 +1,6 @@
+[submodule "External/saiga"]
+	path = External/saiga
+	url = ../../nolewi/saiga.git
+[submodule "External/tensorboard_logger"]
+	path = External/tensorboard_logger
+	url = https://github.com/RustingSword/tensorboard_logger.git
